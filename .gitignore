@@ -1,5 +1,6 @@
 # Jupyter Notebook outputs
 *.png
+*.pdf
 
 # Model files
 *.pkl

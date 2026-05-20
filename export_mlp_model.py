@@ -33,6 +33,7 @@ TARGET_COL = 'Intraoperation (GR)'
 
 def main():
     df = pd.read_csv(DATASET_PATH)
+    df = df.dropna(subset=FEATURE_COLS + [TARGET_COL])
     print(f'Loaded {len(df)} rows')
 
     X = df[FEATURE_COLS].values.astype(np.float32)
