@@ -2,6 +2,9 @@
 *.png
 *.pdf
 
+# But keep README assets (figures) committed in .github
+!.github/*.png
+
 # Model files
 *.pkl
 

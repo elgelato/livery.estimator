@@ -5,14 +5,12 @@
   </picture>
 </p>
 
-<h1 align="center">livery-estimator</h1>
+---
 
 <p align="center">
   Machine learning pipeline for predicting liver weight from preoperative measurements.<br>
   Trains and exports the models served by <a href="https://livery.one">livery.one</a>.
 </p>
-
----
 
 ## Dataset
 
