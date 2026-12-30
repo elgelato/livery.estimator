@@ -131,8 +131,8 @@ cp tfjs_model/scaler_params.json ../livery-one/public/models/
 
 ## Related repositories
 
-- **[livery-one](https://github.com/kdraslan/livery.one)** — the web app that serves these models.
-- **[livery-article](https://github.com/kdraslan/livery.article)** — the research paper behind the method.
+- **[livery-one](https://github.com/elgelato/livery.one)** — the web app that serves these models.
+- **[livery-article](https://github.com/elgelato/livery.article)** — the research paper behind the method.
 
 ## Authors
 
